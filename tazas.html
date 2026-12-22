@@ -35,6 +35,50 @@ background:#000;
 
      <a class="video-item" href="img/merchandising/TazaMojonEnElCamino.jpeg" target="_blank">
         <img src="img/merchandising/MockupTazaMojonEnElCamino.jpeg" alt="MockupTazaMojonEnElCamino">
+
+          <img src="img/merchandising/TazaMojonEnElCamino.jpeg" alt="Taza Mojón" class="miniatura" onclick="abrirModal(this.src)">
+
+<!-- El visor oculto (Lightbox) -->
+<div id="miModal" class="modal" onclick="cerrarModal()">
+  <span class="cerrar">&times;</span>
+  <img class="modal-contenido" id="imgAmpliada">
+</div>
+
+<style>
+.miniatura { cursor: pointer; max-width: 100%; border-radius: 8px; }
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+}
+.modal-contenido {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+}
+.cerrar {
+  position: absolute;
+  top: 20px; right: 35px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+</style>
+
+<script>
+function abrirModal(src) {
+  document.getElementById('miModal').style.display = 'flex';
+  document.getElementById('imgAmpliada').src = src;
+}
+function cerrarModal() {
+  document.getElementById('miModal').style.display = 'none';
+}
+</script>
     </a>
      
 
