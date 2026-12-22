@@ -1,0 +1,86 @@
+
+<html>
+<head>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.videos-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin:40px 0;
+}
+.video-item iframe{
+width:100%;
+aspect-ratio:16/9;
+border:none;
+border-radius:12px;
+background:#000;
+}
+@media(max-width:900px){
+.videos-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:600px){
+.videos-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body class="extras-page">
+
+<!-- MENÚ COMPARTIDO -->
+<div id="menu-container"></div>
+<script src="menu.js"></script>
+
+<!-- CONTENIDO DE EXTRAS -->
+<!--<div class='wrap'><h1>Extras</h1></div>-->
+
+<div class='wrap'>
+
+<a class="btn"
+   href=""
+   target="_blank"
+   rel="noopener noreferrer">
+   Ver Playlist Completa en YouTube
+</a>
+
+<div class="videos-grid">
+
+<a class="video-item" href="" target="_blank">
+<img src="img/extras/7_errores.png" alt="Extra 8">
+</a>
+
+<a class="video-item" href="https://youtu.be/sgCxSCtwp4k" target="_blank">
+<img src="img/extras/hacer_camino_anyo_santo.png" alt="Extra 7">
+</a>
+
+<a class="video-item" href="https://youtu.be/cZEI3je3mWE" target="_blank">
+<img src="img/extras/me_voy_al_camino_ingles.png" alt="Extra 6">
+</a>
+
+<a class="video-item" href="https://youtu.be/cZEI3je3mWE" target="_blank">
+<img src="img/extras/dia_real.png" alt="Extra 5">
+</a>
+
+<a class="video-item" href="https://youtu.be/Fukzq5NUnZU" target="_blank">
+<img src="img/extras/que_camino_elegir.png" alt="Extra 4">
+</a>
+
+<a class="video-item" href="https://youtu.be/1aHm2EWoMYs" target="_blank">
+<img src="img/extras/PrecioCamino.png" alt="Extra 3">
+</a>
+
+<a class="video-item" href="https://youtu.be/DOVxvPn-CWc" target="_blank">
+<img src="img/extras/entrevistaSevilla.png" alt="Extra 2">
+</a>
+
+<a class="video-item" href="https://youtu.be/OkSE4R8XKOE" target="_blank">
+<img src="img/extras/entrevistaChipiona.png" alt="Extra 1">
+</a>
+
+</div>
+</div>
+
+</body>
+</html>
