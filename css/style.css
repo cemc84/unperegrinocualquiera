@@ -39,6 +39,41 @@ nav a{
     font-weight:700;
 }
 
+.nav-dropdown{
+    position:relative;
+}
+
+.nav-dropdown-menu{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    min-width:150px;
+    padding:8px 0;
+    background:rgba(0,0,0,.95);
+}
+
+.nav-dropdown-menu a{
+    display:block;
+    padding:10px 16px;
+    white-space:nowrap;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a:focus{
+    background:var(--green);
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu{
+    display:block;
+}
+
+#tazas,
+#camisetas{
+    scroll-margin-top:90px;
+}
+
 /* PORTADA */
 
 .hero{
